@@ -1,7 +1,5 @@
 User-agent: *
 Allow: /
-Disallow: /privacy/
 Disallow: /situs/privacy/
-Disallow: /sin-city-desert-dreams/privacy/
 
 Sitemap: https://www.bristleconeartists.com/sitemap.xml
