@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /situs/privacy/
 
 Sitemap: https://www.bristleconeartists.com/sitemap.xml
